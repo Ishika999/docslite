@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor. Create, edit, and share rich-text documents with teammates.
 
-**Live demo:** https://your-app.vercel.app  
+**Live demo:** https://docslite-three.vercel.app/ 
 **Test accounts:** alice@demo.com · bob@demo.com · carol@demo.com (switch via the user menu, top right)
 
 ---
@@ -23,7 +23,7 @@ A lightweight collaborative document editor. Create, edit, and share rich-text d
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/you/docslite.git
+git clone https://github.com/Ishika999/docslite
 cd docslite
 npm install
 ```
@@ -42,8 +42,8 @@ cp .env.example .env.local
 
 Edit `.env.local`:
 ```
-NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key-here
+NEXT_PUBLIC_SUPABASE_URL=https://vwsiroalzhwgspwzndsh.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_xpbZVEjWip-iulwfO6qthA_sWlpcROf
 ```
 
 ### 4. Run the dev server
