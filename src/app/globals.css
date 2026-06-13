@@ -1,0 +1,64 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #ffffff;
+  --bg2: #f7f6f3;
+  --bg3: #f0efe9;
+  --border: rgba(0,0,0,0.12);
+  --border2: rgba(0,0,0,0.22);
+  --text: #1a1a18;
+  --text2: #5a5a56;
+  --text3: #9a9992;
+  --accent: #534AB7;
+  --accent-bg: #EEEDFE;
+  --danger: #A32D2D;
+  --danger-bg: #FCEBEB;
+  --success-bg: #E1F5EE;
+  --success: #0F6E56;
+  --radius: 8px;
+  --radius-lg: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1a;
+    --bg2: #242422;
+    --bg3: #2a2a28;
+    --border: rgba(255,255,255,0.10);
+    --border2: rgba(255,255,255,0.20);
+    --text: #e8e6de;
+    --text2: #a8a69e;
+    --text3: #68665e;
+    --accent: #7F77DD;
+    --accent-bg: #26215C;
+  }
+}
+
+html, body { height: 100%; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg3); color: var(--text); }
+
+button { font-family: inherit; cursor: pointer; }
+input, textarea { font-family: inherit; }
+
+/* TipTap editor content styles */
+.ProseMirror {
+  outline: none;
+  min-height: 400px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text);
+}
+.ProseMirror p { margin-bottom: 0.75em; }
+.ProseMirror h1 { font-size: 2em; font-weight: 600; margin: 1em 0 0.4em; }
+.ProseMirror h2 { font-size: 1.5em; font-weight: 600; margin: 0.9em 0 0.35em; }
+.ProseMirror h3 { font-size: 1.2em; font-weight: 600; margin: 0.8em 0 0.3em; }
+.ProseMirror ul, .ProseMirror ol { padding-left: 1.5em; margin-bottom: 0.75em; }
+.ProseMirror li { margin-bottom: 0.25em; }
+.ProseMirror code { background: var(--bg2); padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.88em; }
+.ProseMirror blockquote { border-left: 3px solid var(--border2); padding-left: 1em; color: var(--text2); margin: 1em 0; }
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: var(--text3);
+  pointer-events: none;
+  float: left;
+  height: 0;
+}
